@@ -1,10 +1,10 @@
 export const homeCopy = {
   hero: {
     eyebrow: 'Protegemos a quienes cuidan de los demás',
-    titlePrefix: 'Tu tranquilidad legal',
-    titleSuffix: 'es nuestra especialidad',
+    titlePrefix: 'Tu tranquilidad jurídica,',
+    titleSuffix: 'nuestra especialidad',
     description:
-      'En LegalMed somos especialistas en salud legal. Asesoramos, prevenimos y defendemos a médicos, directores medicos, odontólogos, profesionales de la salud, clínicas e instituciones sanitarias frente a sus desafíos legales y regulatorios.',
+      'En LegalMed protegemos jurídicamente a quienes cuidan vidas. Ofrecemos asesoría legal, gestión preventiva de riesgos y defensa especializada a profesionales e instituciones del sector salud, brindándoles seguridad y respaldo en el desarrollo de su profesión.',
     cta: {
       label: 'Solicitar evaluación legal',
       href: '#',
@@ -12,17 +12,43 @@ export const homeCopy = {
   },
 
   importance: {
-    title: '¿Quiénes somos?',
+    title: 'Quiénes somos',
     description:
-      'El derecho médico requiere una mirada especializada',
+      'Entendemos tu profesión. Protegemos tu trayectoria.',
     benefits: [
-      'El ejercicio de la medicina y de las profesiones de la salud implica responsabilidades legales, administrativas, regulatorias y profesionales.',
-      'En LegalMed integramos el conocimiento jurídico con la comprensión de las necesidades del sector salud para brindar asesoría preventiva, acompañamiento estratégico y defensa especializada.',
-      'Nuestro propósito es ayudarte a tomar decisiones informadas, reducir riesgos y afrontar las situaciones legales con mayor claridad y respaldo profesional.',
+      'En LegalMed sabemos que ejercer una profesión dedicada a la salud implica grandes responsabilidades y constantes desafíos legales. Por eso, nacimos con un propósito claro: brindar protección jurídica especializada a quienes cuidan la salud de los demás.',
+      'Somos una firma que integra el conocimiento jurídico con la experiencia clínica y administrativa. Nuestro equipo de abogados, médicos, odontólogos y administradores nos permite comprender la realidad del sector salud desde dentro.',
+      'Nuestro compromiso es respaldar tu ejercicio profesional, proteger tus intereses y ayudarte a trabajar con mayor tranquilidad.',
     ],
-    image: '/assets/images/porque-escogernos.jpg',
-    videoUrl:
-      'https://player.cloudinary.com/embed/?public_id=copy_DBCFA7FD-AD1D-4246-BF88-0D0ED1104207_fyhd4h&cloud_name=deewry1j8&profile=cld-default',
+    image: '/assets/images/importancia.png',
+    videoUrl: '',
+  },
+  vision: {
+    eyebrow: 'Nuestra visión',
+    title: '¿Te encuentras frente a una situación legal o regulatoria?',
+    cards: [
+      {
+        title: 'Visión',
+        text:
+          'Ser la firma referente a nivel nacional en derecho médico y gestión regulatoria sanitaria, reconocida por transformar la defensa del sector salud a través de un enfoque multidisciplinario de excelencia, innovación preventiva y resultados efectivos.',
+        image: '/assets/images/prevencion.png',
+        alt: 'riesgo-biologico',
+      },
+      {
+        title: 'Misión',
+        text:
+          'Brindar blindaje legal preventivo y defensa especializada a profesionales y establecimientos de salud, integrando conocimientos jurídicos, clínicos y administrativos. Trabajamos con rigor técnico y estratégico para proteger su ejercicio profesional, reputación y patrimonio, permitiéndoles enfocarse con tranquilidad en el cuidado de sus pacientes',
+        image: '/assets/images/procedimientos.png',
+        alt: 'ergonomia-sanitaria',
+      },
+      {
+        title: 'Valores',
+        text:
+          'Sinergia Multidisciplinaria, Etica y confidencialidad, Enfoque preventivo, rigor técnico-científico, compromiso y cercanía',
+        image: '/assets/images/defensa.png',
+        alt: 'salud-mental-ocupacional',
+      }
+    ],
   },
 
   about: {
@@ -72,38 +98,72 @@ export const homeCopy = {
     title: 'Servicios legales para el sector salud',
     items: [
       {
-        title: 'Prevención legal',
+        title: 'Blindaje legal',
+        description:
+          '3 planes de suscripción adaptados al nivel de exposición y necesidades de cada profesional o establecimiento de salud, para que cuentes con respaldo permanente antes, durante y después de cada atención.',
         image: '/assets/images/servicio-1.jpg',
       },
       {
-        title: 'Defensa médico legal',
-        image: '/assets/images/servicio-5.jpg',
-      },
-      {
         title: 'Cumplimiento sanitario',
+        description:
+          'Acompañamos a consultorios, policlínicos, clínicas y laboratorios en la adecuación integral de sus instalaciones y procesos para operar formalmente y evitar contingencias regulatorias.',
         image: '/assets/images/trending4.png',
       },
       {
-        title: 'Asesoría a clínicas e IPRESS',
+        title: 'Auditoría y gestión de riesgos',
+        description:
+          'Identificamos vulnerabilidades clínicas, administrativas y legales dentro de tu práctica profesional o institución antes de que generen reclamos de pacientes o sanciones estatales.',
         image: '/assets/images/servicio-2.jpg',
       },
       {
-        title: 'Auditoría y gestión de riesgos',
-        image: '/assets/images/servicio-4.jpg',
+        title: 'Capacitación y formación',
+        description:
+          'Fortalecemos las competencias de los profesionales de la salud y su personal administrativo mediante programas prácticos enfocados en la prevención de conflictos y el cumplimiento normativo.',
+        image: '/assets/images/servicio-6.jpg',
       },
       {
-        title: 'Capacitación y formación',
-        image: '/assets/images/servicio-6.jpg',
+        title: 'Fiscalizaciones Susalud / Digesa / Minsa ',
+        description:
+          'Intervenimos antes, durante y después de las inspecciones inopinadas o programadas de las entidades fiscalizadoras para proteger la operatividad de tu establecimiento y reducir o anular multas administrativas.',
+        image: '/assets/images/servicio-5.jpg',
+      },
+      {
+        title: 'Defensa médico legal',
+        description:
+          'Brindamos patrocinio y representación jurídica especializada ante denuncias, demandas o reclamos derivados del acto médico y asistencial. Nuestro equipo de abogados y peritos médicos/odontólogos analiza el caso desde el rigor clínico y legal para construir una defensa sólida.',
+        image: '/assets/images/servicio-4.jpg',
       },
     ],
   },
 
+  subscription: {
+    eyebrow: 'Blindaje jurídico',
+    title: 'Planes de suscripción',
+    description:
+      '3 planes de suscripción adaptados al nivel de exposición y necesidades de cada profesional o establecimiento de salud, para que cuentes con respaldo permanente antes, durante y después de cada atención.',
+    plans: [
+      {
+        name: 'Essential',
+        price: 'S/ 99',
+        features: [
+          'Alertas Normativas',
+          'Advanced Search',
+          'No attribution required',
+        ],
+        notIncludedFeatures: ['Advanced Search', 'No attribution required'],
+        cta: {
+          label: 'Suscribirme'
+        }
+      }
+    ]
+  },
+
   team: {
-    eyebrow: '¿Por qué elegir Legalmed?',
+    eyebrow: '¿Por qué elegir LegalMed?',
     title: 'Una mirada especializada en salud legal',
     members: [
       {
-        name: 'Especialización en salud',
+        name: 'Especialistas en salud',
         role:
           'Comprendemos los desafíos jurídicos y regulatorios propios de los profesionales e instituciones del sector salud.',
         image: '/assets/images/especialistas-en-salud.jpeg',

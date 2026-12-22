@@ -1,11 +1,11 @@
-import Link from "next/link";
-import { useRouter } from "next/router";
+import Link from 'next/link';
+import { useRouter } from 'next/router';
 /* eslint-disable max-len */
-import { useState } from "react";
-import { useDispatch, useSelector } from "react-redux";
+import { useState } from 'react';
+import { useDispatch, useSelector } from 'react-redux';
 
-import { IRootState } from "../../store";
-import { toggleDirection, toggleTheme } from "../../store/themeConfigSlice";
+import { IRootState } from '../../store';
+import { toggleDirection, toggleTheme } from '../../store/themeConfigSlice';
 
 const Header = (props: any) => {
   const router = useRouter();
@@ -28,9 +28,7 @@ const Header = (props: any) => {
   };
 
   return (
-    <header
-      className={`sticky top-0 z-50 bg-black/10 duration-300 ${props.className}`}
-    >
+    <header className={`sticky top-0 z-50 ${props.className}`}>
       <div className="container">
         <div className="flex items-center justify-between py-2 lg:py-0">
           <Link href="/">
