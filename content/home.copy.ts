@@ -239,7 +239,7 @@ export const homeCopy = {
   },
 
   contact: {
-    title: 'genda una auditoría preventiva de 20 minutos.',
+    title: 'Agenda una auditoría preventiva de 20 minutos.',
     phone: {
       label: 'Llámanos',
       display: '993 799 019',

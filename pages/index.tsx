@@ -622,7 +622,7 @@ const Index = () => {
           </span>
         </div>
         <Link
-          href="https://api.whatsapp.com/send?phone=51973799019&text=Hola%2C%20quisiera%20una%20evaluación%20preventiva"
+          href="https://api.whatsapp.com/send?phone=51973799019&text=Hola%20quisiera%20una%20evaluación%20preventiva"
           target="_blank"
           id="message-whatsapp"
         >
