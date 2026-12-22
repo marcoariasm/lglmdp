@@ -1,9 +1,9 @@
-import Image from 'next/image';
-import Link from 'next/link';
-import { useRef } from 'react';
+import Image from "next/image";
+import Link from "next/link";
+import { useRef } from "react";
 
-import Modal from '../components/Modal';
-import { homeCopy } from '../content/home.copy';
+import Modal from "../components/Modal";
+import { homeCopy } from "../content/home.copy";
 
 const includedFeature = (
   <svg
@@ -469,7 +469,7 @@ const Index = () => {
       </section>
 
       {/* mirada especializada */}
-      {/* <section
+      <section
         className="bg-[url(/assets/images/team-bg.png)] bg-cover bg-center bg-no-repeat py-9 dark:bg-black/50 lg:py-[100px]"
         id="team"
       >
@@ -477,8 +477,9 @@ const Index = () => {
           <div className="heading text-center">
             <h6>{copy.team.eyebrow}</h6>
             <h4>{copy.team.title}</h4>
+            <p>{copy.team.description}</p>
           </div>
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-2">
+          <div className="grid gap-8 sm:grid-cols-3 lg:grid-cols-3">
             {copy.team.members.map((member) => (
               <div
                 key={member.name}
@@ -499,7 +500,7 @@ const Index = () => {
             ))}
           </div>
         </div>
-      </section> */}
+      </section>
 
       {/* Noticias */}
       {/* <section className="py-8 lg:py-10" id="news">

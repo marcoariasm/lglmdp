@@ -160,20 +160,27 @@ export const homeCopy = {
 
   team: {
     eyebrow: '¿Por qué elegir LegalMed?',
-    title: 'Una mirada especializada en salud legal',
+    title: 'Tú dedícate a salvar vidas, nosotros blindamos tu ejercicio profesional',
+    description: 'El sector salud está sujeto a una fiscalización constante y rigurosa. En LEGALMED combinamos experiencia jurídica especializada en derecho médico y sanitario con un enfoque 100 % preventivo. Anticipamos riesgos antes de que se conviertan en multas, cierres temporales o procesos judiciales.',
     members: [
       {
-        name: 'Especialistas en salud',
+        name: 'Prevención real',
         role:
-          'Comprendemos los desafíos jurídicos y regulatorios propios de los profesionales e instituciones del sector salud.',
+          'Auditamos tus procesos, historias clínicas y protocolos antes de una inspección.',
         image: '/assets/images/especialistas-en-salud.jpeg',
       },
       {
-        name: 'Enfoque preventivo y estratégico',
+        name: 'Defensa especializada',
         role:
-          'Identificamos riesgos de forma anticipada y acompañamos cada caso con una orientación clara y personalizada.',
+          'Representación técnica y legal ante entidades reguladoras (SUSALUD, DIGESA, municipalidades y fuero judicial).',
         image: '/assets/images/estrategia-legal-salud.jpeg',
       },
+      {
+        name: 'Respuesta inmediata',
+        role:
+          'Acompañamiento directo ante contingencias, reclamos o fiscalizaciones inopinadas.',
+        image: '/assets/images/servicio-3.jpg',
+      }
     ],
   },
   news: {
