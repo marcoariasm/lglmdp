@@ -615,14 +615,14 @@ const Index = () => {
       <div className="fixed bottom-5 left-5 z-10">
         <div className="bottom-5 z-10 mb-2 block bg-white p-1">
           <span className="text-xs leading-4">
-            <p>¿Tienes dudas?</p>
+            <p>Solicita una evaluación</p>
             <p>
               <strong>¡Escríbenos!</strong>
             </p>
           </span>
         </div>
         <Link
-          href="https://api.whatsapp.com/send?phone=51973799019&text=Hola%2C%20quisiera%20mas%20informacion"
+          href="https://api.whatsapp.com/send?phone=51973799019&text=Hola%2C%20quisiera%20una%20evaluación%20preventiva"
           target="_blank"
           id="message-whatsapp"
         >

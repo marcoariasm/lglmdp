@@ -239,7 +239,7 @@ export const homeCopy = {
   },
 
   contact: {
-    title: 'Entendemos el entorno de salud para anticipar riesgos, orientar decisiones y acompañarte con claridad.',
+    title: 'genda una auditoría preventiva de 20 minutos.',
     phone: {
       label: 'Llámanos',
       display: '993 799 019',
